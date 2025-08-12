@@ -13,7 +13,7 @@ function ListItems() {
 
     useEffect(() => {
         console.log("Component ListItems reloaded")
-    },[items]);
+    },[]);
 
     return (
         <div>
